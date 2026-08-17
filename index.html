@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Deere | Inovação e Alta Performance no Campo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Accessibility Bar -->
+    <div class="accessibility-bar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+        <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+        <button id="btn-contrast" aria-label="Alternar alto contraste"><i class="fa-solid fa-eye"></i> Alto Contraste</button>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">John <span>Deere</span></a>
+            <nav class="nav" aria-label="Navegação principal">
+                <a href="#solucoes">Soluções</a>
+                <a href="#tecnologia">Tecnologia</a>
+                <a href="#depoimentos">Resultados</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="#cta" class="btn btn-primary">Falar com Consultor</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Liderança Mundial em Conectividade Agrícola</span>
+                <h1>O Futuro do Agronegócio é Inteligente, Autônomo e John Deere.</h1>
+                <p>Maximize seu rendimento por hectare com a maior rede de máquinas conectadas do planeta. Tecnologia de precisão que reduz custos operacionais e eleva sua produtividade ao nível máximo.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary">Solicitar Cotação Exclusiva</a>
+                    <a href="#tecnologia" class="btn btn-secondary">Explorar Conectividade</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-card">
+                    <i class="fa-solid fa-tractor icon-card"></i>
+                    <h3>Ecossistema Conectado</h3>
+                    <p>Telemetria em tempo real para otimização total da sua frota.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios / Soluções -->
+    <section id="solucoes" class="solucoes">
+        <div class="container">
+            <div class="section-title">
+                <h2>Por que a John Deere lidera a nova era do campo?</h2>
+                <p>Unimos engenharia pesada de alta durabilidade com a mais avançada inteligência de dados para sua lavoura render mais.</p>
+            </div>
+            <div class="grid-solucoes">
+                <div class="card-solucao">
+                    <div class="icon-box"><i class="fa-solid fa-wifi"></i></div>
+                    <h3>Operations Center™</h3>
+                    <p>Gerencie toda a sua operação na palma da mão. Visualize mapas de plantio, taxa variável de aplicação e dados de colheita em tempo real.</p>
+                </div>
+                <div class="card-solucao">
+                    <div class="icon-box"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>See & Spray™ Inteligência Artificial</h3>
+                    <p>Câmeras e algoritmos avançados que identificam e pulverizam apenas as plantas daninhas, economizando até 77% em defensivos.</p>
+                </div>
+                <div class="card-solucao">
+                    <div class="icon-box"><i class="fa-solid fa-gears"></i></div>
+                    <h3>Manutenção Preditiva Expert Connect</h3>
+                    <p>Seus equipamentos monitorados 24/7 por concessionários autorizados para evitar paradas não planejadas em momentos cruciais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrossel de Máquinas e Tecnologias -->
+    <section id="tecnologia" class="tecnologia-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Equipamentos de Alta Performance</h2>
+                <p>Inovação desenhada para atender os desafios específicos da sua propriedade.</p>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel-track" id="carousel-track">
+                    <!-- Renderizado via JS -->
+                </div>
+                <button class="carousel-btn prev" id="carousel-prev" aria-label="Slide anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="carousel-next" aria-label="Próximo slide"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos (Prova Social) -->
+    <section id="depoimentos" class="depoimentos-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Resultados Comprovados no Campo</h2>
+                <p>Quem confia na marca verde e amarela colhe mais rápido e com mais margem de lucro.</p>
+            </div>
+            <div class="grid-depoimentos">
+                <div class="card-depoimento">
+                    <p class="depoimento-texto">"Com a telemetria do Operations Center, reduzimos o consumo de combustível da frota de tratores em 18% no primeiro ano de uso. A precisão no plantio é imbatível."</p>
+                    <div class="depoimento-autor">
+                        <h4>Carlos Eduardo Mendes</h4>
+                        <span>Produtor de Grãos - Mato Grosso (12.000 ha)</span>
+                    </div>
+                </div>
+                <div class="card-depoimento">
+                    <p class="depoimento-texto">"O suporte preditivo dos concessionários John Deere salva safras. Eles identificaram um pico de pressão na colhedora antes mesmo de acender o alerta na minha tela."</p>
+                    <div class="depoimento-autor">
+                        <h4>Fernanda Vasconcelos</h4>
+                        <span>Gestora Agrícola - Paraná</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Perguntas Frequentes</h2>
+                <p>Tire suas dúvidas sobre integração de tecnologia e suporte para sua frota.</p>
+            </div>
+            <div class="faq-accordion" id="faq-accordion">
+                <!-- Renderizado via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="cta" class="cta-section">
+        <div class="container cta-container">
+            <h2>Eleve a eficiência da sua lavoura ao patamar máximo</h2>
+            <p>Preencha os dados abaixo e receba um atendimento exclusivo da concessionária John Deere mais próxima da sua região com condições especiais de financiamento.</p>
+            <form class="cta-form" id="cta-form">
+                <input type="text" id="lead-nome" placeholder="Seu nome completo" required aria-label="Nome completo">
+                <input type="email" id="lead-email" placeholder="Seu e-mail corporativo/pessoal" required aria-label="E-mail">
+                <input type="tel" id="lead-telefone" placeholder="DDD + WhatsApp" required aria-label="Telefone WhatsApp">
+                <button type="submit" class="btn btn-primary">Solicitar Atendimento Exclusivo</button>
+            </form>
+            <p class="scarcity-text"><i class="fa-solid fa-bolt"></i> Atendimento prioritário para solicitações registradas hoje.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 John Deere Brasil. Todos os direitos reservados. Nada roda como um Deere™.</p>
+            <div class="footer-links">
+                <a href="#">Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
